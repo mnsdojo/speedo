@@ -1,0 +1,21 @@
+{
+  "name": "speedo",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "speedo": "dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "ora": "^8.2.0"
+  }
+}
